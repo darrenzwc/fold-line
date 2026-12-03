@@ -1,0 +1,27 @@
+{
+  "name": "foldline",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/baskervville": "^5.2.0",
+    "@fontsource/source-sans-3": "^5.2.0",
+    "@react-three/fiber": "8.18.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "three": "0.174.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@types/three": "0.174.0",
+    "@vitejs/plugin-react": "4.7.0",
+    "typescript": "~5.8.3",
+    "vite": "^6.4.0"
+  }
+}
